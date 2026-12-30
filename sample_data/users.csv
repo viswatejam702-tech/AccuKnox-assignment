@@ -1,0 +1,8 @@
+name,email
+Viswa,viswa@example.com
+Alex,alex@example.com
+Sam,sam@example.com
+Priya,PRIYA@EXAMPLE.COM
+Viswa Duplicate,viswa@example.com
+Bad Email,not-an-email
+,missing-name@example.com
